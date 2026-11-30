@@ -46,7 +46,9 @@ function fmtTanggal(ms) {
 // Pilihan batas waktu polling: [lama dalam milidetik, tulisan]
 const DURASI = [
   ['0', 'Tanpa batas waktu'],
+  ['1800000', '30 menit'],
   ['3600000', '1 jam'],
+  ['10800000', '3 jam'],
   ['21600000', '6 jam'],
   ['86400000', '1 hari'],
   ['259200000', '3 hari'],
