@@ -108,8 +108,3 @@ select {
   width: 100%; font: inherit; padding: 10px 12px;
   border: 1px solid var(--border); border-radius: 8px; margin-bottom: 8px; background: #fff;
 }
-
-select {
-  width: 100%; font: inherit; padding: 10px 12px;
-  border: 1px solid var(--border); border-radius: 8px; margin-bottom: 8px; background: #fff;
-}
